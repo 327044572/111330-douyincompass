@@ -1,0 +1,25 @@
+{
+  "id": "com.111330.douyincompass",
+  "name": "抖音罗盘助手",
+  "version": "2.0.4",
+  "description": "巨量百应 / 抖音罗盘榜单辅助：在保持器里打开罗盘榜单页时自动注入，页面右侧圆钮打开「视频复制列表」，按页面自己的分页加载全部榜单，一键复制抖音视频链接；点封面直接用系统浏览器打开对应抖音视频。接口只返回 video_ref 时自动换成真实 video_id 并记住结果。",
+  "author": "111330.com",
+  "homepage": "https://111330.com",
+  "icon": "icon.png",
+  "matches": [
+    "https://compass.jinritemai.com/talent/video-rank*",
+    "https://compass.jinritemai.com/talent/product-rank*",
+    "https://compass.jinritemai.com/shop/chance/video-rank*",
+    "https://compass.jinritemai.com/shop/chance/video-talent-rank*",
+    "https://compass.jinritemai.com/shop/chance/product-rank*",
+    "https://compass.jinritemai.com/shop/chance/merchandise-product-rank*",
+    "https://compass.jinritemai.com/shop/chance/rank-product*",
+    "https://compass.jinritemai.com/shop/chance/rank-product/detail*",
+    "https://compass.jinritemai.com/shop/chance/rank-live*"
+  ],
+  "content": "content.js",
+  "styles": "styles.css",
+  "main": "main.js",
+  "minAppVersion": "2.13.0",
+  "permissions": []
+}
